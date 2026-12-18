@@ -55,19 +55,19 @@
     font-size: 0.875em;
     transform: rotate(var(--hrAngle));
   }
-  .clock_hand--h .clock_number {
+  .clock__hand--h .clock__number {
     color: hsl(var(--hue),10%,30%);
   }
-  .clock_hand--h .clock_number:nth-child(1) {
+  .clock__hand--h .clock__number:nth-child(1) {
     transform: translateY(-100%) rotate(calc(var(--hrAngle) * -1));
   }
-  .clock_hand--h .clock_number:nth-child(2) {
+  .clock__hand--h .clock__number:nth-child(2) {
     transform: translateY(-200%) rotate(calc(var(--hrAngle) * -1));
   }
-  .clock_hand--h .clock_number:nth-child(3) {
+  .clock__hand--h .clock__number:nth-child(3) {
     transform: translateY(-300%) rotate(calc(var(--hrAngle) * -1));
   }
-  .clock_hand--h .clock_number:nth-child(4) {
+  .clock__hand--h .clock__number:nth-child(4) {
     transform: translateY(-400%) rotate(calc(var(--hrAngle) * -1));
   }
   .clock__hand--m {
@@ -75,47 +75,47 @@
     text-shadow: 0 0.0625em 0.125em hsla(var(--hue),90%,10%,0.5);
     transform: rotate(var(--minAngle));
   }
-  .clock_hand--m .clock_number {
+  .clock__hand--m .clock__number {
     color: hsl(var(--hue),10%,20%);
   }
-  .clock_hand--m .clock_number:nth-child(1) {
+  .clock__hand--m .clock__number:nth-child(1) {
     transform: translateY(-100%) rotate(calc(var(--minAngle) * -1));
   }
-  .clock_hand--m .clock_number:nth-child(2) {
+  .clock__hand--m .clock__number:nth-child(2) {
     transform: translateY(-200%) rotate(calc(var(--minAngle) * -1));
   }
-  .clock_hand--m .clock_number:nth-child(3) {
+  .clock__hand--m .clock__number:nth-child(3) {
     transform: translateY(-300%) rotate(calc(var(--minAngle) * -1));
   }
-  .clock_hand--m .clock_number:nth-child(4) {
+  .clock__hand--m .clock__number:nth-child(4) {
     transform: translateY(-400%) rotate(calc(var(--minAngle) * -1));
   }
-  .clock_hand--m .clock_number:nth-child(5) {
+  .clock__hand--m .clock__number:nth-child(5) {
     transform: translateY(-500%) rotate(calc(var(--minAngle) * -1));
   }
   .clock__hand--s {
     text-shadow: 0 0.0625em 0.1875em hsla(var(--hue),90%,10%,0.3);
     transform: rotate(var(--secAngle));
   }
-  .clock_hand--s .clock_number {
+  .clock__hand--s .clock__number {
     color: var(--fg);
   }
-  .clock_hand--s .clock_number:nth-child(1) {
+  .clock__hand--s .clock__number:nth-child(1) {
     transform: translateY(-100%) rotate(calc(var(--secAngle) * -1));
   }
-  .clock_hand--s .clock_number:nth-child(2) {
+  .clock__hand--s .clock__number:nth-child(2) {
     transform: translateY(-200%) rotate(calc(var(--secAngle) * -1));
   }
-  .clock_hand--s .clock_number:nth-child(3) {
+  .clock__hand--s .clock__number:nth-child(3) {
     transform: translateY(-300%) rotate(calc(var(--secAngle) * -1));
   }
-  .clock_hand--s .clock_number:nth-child(4) {
+  .clock__hand--s .clock__number:nth-child(4) {
     transform: translateY(-400%) rotate(calc(var(--secAngle) * -1));
   }
-  .clock_hand--s .clock_number:nth-child(5) {
+  .clock__hand--s .clock__number:nth-child(5) {
     transform: translateY(-500%) rotate(calc(var(--secAngle) * -1));
   }
-  .clock_hand--s .clock_number:nth-child(6) {
+  .clock__hand--s .clock__number:nth-child(6) {
     transform: translateY(-600%) rotate(calc(var(--secAngle) * -1));
   }
   .clock__hand--ap {
@@ -129,10 +129,10 @@
       --bg: hsl(var(--hue),10%,30%);
       --fg: hsl(var(--hue),10%,90%);
     }
-    .clock_hand--h .clock_number {
+    .clock__hand--h .clock__number {
       color: hsl(var(--hue),10%,70%);
     }
-    .clock_hand--m .clock_number {
+    .clock__hand--m .clock__number {
       color: hsl(var(--hue),10%,80%);
     }
   }
