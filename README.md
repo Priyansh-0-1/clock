@@ -26,10 +26,6 @@ python3 -m http.server
 
 Then visit `http://localhost:8000/C16.html`.
 
-## Known issue
-
-`C16.html` currently loads `a16.js`, but the script in this repository is named `C16.js`, and some template literals in `C16.js` are missing their backticks. Both need fixing before the clock will run as intended.
-
 ## Author
 
 Priyansh Liya — [Priyansh-0-1](https://github.com/Priyansh-0-1)
